@@ -1,0 +1,55 @@
+{
+  "input_dir": null,
+  "output_dir": "/content/XAHE_outputs_v22_demo512",
+  "demo": true,
+  "image_size": 512,
+  "max_images": null,
+  "runs": 10,
+  "key": "change-this-secret-key-before-submission",
+  "variant": "full_xahe",
+  "keystream_mode": "fast_xof",
+  "channel_preset": "moderate",
+  "run_ablation": true,
+  "run_wireless": true,
+  "run_ai": false,
+  "ai_epochs": 3,
+  "seed": 42,
+  "loaded_images": [
+    {
+      "name": "camera",
+      "label": "demo",
+      "shape": [
+        512,
+        512,
+        3
+      ]
+    },
+    {
+      "name": "astronaut",
+      "label": "demo",
+      "shape": [
+        512,
+        512,
+        3
+      ]
+    },
+    {
+      "name": "coins",
+      "label": "demo",
+      "shape": [
+        512,
+        512,
+        3
+      ]
+    },
+    {
+      "name": "moon",
+      "label": "demo",
+      "shape": [
+        512,
+        512,
+        3
+      ]
+    }
+  ]
+}
